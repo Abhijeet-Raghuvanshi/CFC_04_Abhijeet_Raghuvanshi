@@ -6,6 +6,8 @@
  * @date : 27 Aug 2025
  */
 
+
+// Header files
 #include<stdio.h> 				//Standard I/O library
 
 // Global Variable definition
@@ -57,7 +59,7 @@ void pattern038();
 void pattern039();
 void pattern040();
 void pattern041();
-//void pattern042();
+void pattern042();
 void pattern043();
 void pattern044();
 void pattern045();
@@ -2038,6 +2040,7 @@ void pattern034()								// pattern034 is a function of type void
 
 		printf("\n");											// new line
 	}
+	
 }
 
 
@@ -2969,7 +2972,7 @@ void pattern057()										// pattern057 is a function of type void
 			}
 		}
 
-		inum = 1;								        // re-initializing the value to inum									// for increment
+		inum = 1;								        // re-initializing the value to inum
 		printf("\n");									// new line
 	}
 }
