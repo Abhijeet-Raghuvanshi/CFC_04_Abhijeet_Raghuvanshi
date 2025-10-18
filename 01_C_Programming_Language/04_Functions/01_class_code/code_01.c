@@ -1,4 +1,4 @@
-/*
+/**
 	@file : code_01.c
 	@brief : Demonstration of functions in C
 	@author : Abhijeet Raghuvanshi(raghuvanshiabhijeet6@gmail.com)
@@ -11,8 +11,7 @@
 
 //Function Declaration 
 int factorialOfNumber(int in_ivalue);
-
-void printPattern01 (void);
+void printPattern01();
 
 //Entry Point Function
 int main(void)
@@ -40,6 +39,8 @@ int main(void)
 	iresult = factorialOfNumber(ivalue);
 
 	printf("Factorial of %d is : %d\n", ivalue, iresult);
+
+	printPattern01();
 
 	//End statement
 	printf("Program Execution Completed\n");
@@ -74,7 +75,7 @@ void printPattern01(void)
 }
 
 //factorial function definition
-int factorialOfNumber(int in_ivalue)
+int factorialOfNumber(int in_ivalue)				
 {
 	//local variable definition
 	int ifactorial = 0;

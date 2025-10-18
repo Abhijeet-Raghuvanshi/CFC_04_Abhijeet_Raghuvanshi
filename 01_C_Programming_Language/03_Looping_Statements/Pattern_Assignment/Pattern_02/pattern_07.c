@@ -32,7 +32,7 @@ int main(void)
         // Inner Loop
         for(ile = 1; ile <= 5; ++ile)
         {
-                if(ile >= ole && ole <= 6)
+                if(ile >= ole && ole <= 5)
             {
                 printf("%d ", inum);
             }

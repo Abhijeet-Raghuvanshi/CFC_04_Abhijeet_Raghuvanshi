@@ -41,7 +41,7 @@ int main(void)
 			}
 		}
 
-		inum = inum + 2;								// for increment by 2										// for increment
+		inum = inum + 2;								// for increment
 		printf("\n");									// new line
 	}
 }

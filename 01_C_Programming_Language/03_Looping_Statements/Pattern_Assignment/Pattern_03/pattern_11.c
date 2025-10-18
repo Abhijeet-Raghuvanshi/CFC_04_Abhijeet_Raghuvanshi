@@ -1,59 +1,61 @@
 /**
  * @file : pattern_11.c
  * @brief : Implementation of the following Pattern
+ * 			
  * 			D
  * 			D	C
  * 			D	C	B
  * 			D	C	B 	A
  * 			D	C	B	
  * 			D	C	
- * 			D	 			
+ * 			D
+ * 	 			
  * @author : Abhijeet Raghuvanshi(raghuvanshiabhijeet6@gmail.com)
  * @Copyright : -
- * @date : 16 Aug 2025
+ * @date : 2 Sept 2025
  */
 
+//Header 
+#include <stdio.h>
 
-//Header
-#include<stdio.h>
+// Global variable definition
+int ole;
+int ile;
 
-//Global variable definition
-int ole = 0;
-int ile = 0;
-char ch = 'D';
-
-//Entry Point Function
-int main(void)
+int main()
 {
-	//Code
+	// Code
 
 	printf("Program Execution Started\n");
+	char ch = 'D';											// initializing value to ch
 
-	//outer loop
-	for(ole = 0; ole < 7; ole++)
+	for(ole = 0; ole < 7; ole++)						// outer loop
 	{
-		//outer loop body
+		// outer loop body
 
-		//inner loop
-		for(ile = 0; ile < 4; ile++)
+		for(ile = 0; ile < 4; ile++)					// inner loop
 		{
-			//inner loop body
-
-			if(ole > 3 && ile < (7 - ole))
+			// inner loop body
+			if(ole > 3 && ile < (7 - ole))				// condition to print last three lines
 			{
-				printf("%c ", ch);
-				ch = ch - 1;
+				printf("%c\t", ch); 					// printing pattern
+				ch--;									// for decrement
 			}
 
-			else if(ile <= ole && ole <= 3)
+			else if(ile <= ole && ole <= 3)				// condition to print first four lines
 			{
-				printf("%c ", ch);
-				ch = ch - 1;
+				printf("%c\t", ch);						// printng pattern
+				ch--;									// decrement
 			}
 
 		}
-		ch = 'D';
-		printf("\n");
+
+		ch = 'D';										// re-initializing value to ch
+		printf("\n"); 									// new line
 
 	}
+
+	printf("Program Execution Completed\n");
+
+	return(0);
 }

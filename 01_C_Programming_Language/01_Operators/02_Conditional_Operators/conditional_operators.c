@@ -1,6 +1,6 @@
-/*
+/**
 	@name : conditional_opeartors.c
-	@brief : This file demonstrates conditional operators in C
+	@brief : This file demonstrates conditional operators in C.
 	@author : Abhijeet Raghuvanshi (raghuvanshiabhijeet6@gmail.com)
 	@date : 12 July 2025
 	@copyright : -
@@ -9,14 +9,17 @@
 //header file 
 #include <stdio.h>
 
+
 //global variables defination
 int inum1;
 int inum2;
 int iresult;
 
 //entry point function
-int main (void)
+int main(void)
 {
+	// Local variable de
+
 	//code
 
 	//greater than Operation
@@ -59,3 +62,4 @@ int main (void)
 	//return success
 	return (0);
 }
+
