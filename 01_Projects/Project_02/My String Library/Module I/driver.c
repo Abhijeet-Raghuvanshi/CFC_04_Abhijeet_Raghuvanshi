@@ -12,6 +12,9 @@
 
 #include "mv_string.h"
 
+// Constants and macros
+#define MAX_LENGTH 	1024
+
 // Global variable definition
 char* userStringInput = NULL;
 
@@ -24,14 +27,23 @@ int main(void)
 	fprintf( stdout,"Entering main()...");
 	printf("\n\n");
 
+	/***********************************\
+	 * 	String length Function demonstration 
+	/***********************************/ 
+
+	fprintf(stdout,"String Length function demonstration : \n");
+
 	// Memory allocation for string
-	userStringInput = (char*) malloc(sizeof(char) * 100);
+	userStringInput = (char*) malloc(sizeof(char) * MAX_LENGTH);
 
 	// Prompting for input
 	fprintf(stdout,"Enter a String : ");
-	fgets( userStringInput, 100, stdin );
+	fgets( userStringInput, MAX_LENGTH, stdin );
 
 	printf("\n\n");
+
+	// Reallocation of String
+	userStringInput = (char*) realloc(userStringInput, sizeof(char) * (mv_strLen(userStringInput + 1)));
 
 	// Calculating length
 	long long userStringLength = mv_strLen( userStringInput );
@@ -42,6 +54,10 @@ int main(void)
 
 	printf("\n\n");
 
+
+	/***********************************\
+	 * 	String Copy Function demonstration 
+	/***********************************/ 
 
 	// Unallocation of used memory
 	if( userStringInput )
