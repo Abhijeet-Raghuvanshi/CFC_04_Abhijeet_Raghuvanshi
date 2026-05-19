@@ -1,5 +1,5 @@
 /**
- * @file : code01.c 
+ * @file : arrayBasics.c 
  * @brief : Implementation of basic of 2D Array.
  * @author : Abhijeet Raghuvanshi (raghuvanshiabhijeet6@gmail.com)
  * @Copyright : -
