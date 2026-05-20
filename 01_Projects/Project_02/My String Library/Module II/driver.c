@@ -27,37 +27,9 @@ int main(void)
 	fprintf( stdout,"Entering main()...");
 	printf("\n\n");
 
-	/***********************************\
-	 * 	String length Function demonstration 
-	/***********************************/ 
-
-	fprintf(stdout,"String Length function demonstration : \n");
-
-	// Memory allocation for string
-	userStringInput = (char*) malloc(sizeof(char) * MAX_LENGTH);
-
-	// Prompting for input
-	fprintf(stdout,"Enter a String : ");
-	fgets( userStringInput, MAX_LENGTH, stdin );
-
-	printf("\n\n");
-
-	// Reallocation of String
-	userStringInput = (char*) realloc(userStringInput, sizeof(char) * (mv_strLen(userStringInput + 1)));
-
-	// Calculating length
-	long long userStringLength = mv_strLen( userStringInput );
-
-	// Result
-	fprintf(stdout,"Entered String : %s\n", userStringInput);
-	fprintf(stdout,"String Length : %d", userStringLength);
-
-	printf("\n\n");
-
-
-	/***********************************\
+	/**************************************\
 	 * 	String Copy Function demonstration 
-	/***********************************/ 
+	/**************************************/ 
 
 	fprintf(stdout,"String Length function demonstration : \n");
 
@@ -96,12 +68,6 @@ int main(void)
 
 
 	// Unallocation of used memory
-	if( userStringInput )
-	{
-		free( userStringInput );
-		userStringInput = NULL;
-	} 
-
 	if( srcString )
 	{
 		free( srcString );
