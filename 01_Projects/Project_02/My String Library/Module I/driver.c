@@ -24,12 +24,12 @@ int main(void)
 	// Code
 
 	printf("\n");
-	fprintf( stdout,"Entering main()...");
+	fprintf( stdout,"Entering main()..." );
 	printf("\n\n");
 
-	/***********************************\
+	/****************************************\
 	 * 	String length Function demonstration 
-	/***********************************/ 
+	/****************************************/ 
 
 	fprintf(stdout,"String Length function demonstration : \n");
 
@@ -52,12 +52,7 @@ int main(void)
 	fprintf(stdout,"Entered String : %s\n", userStringInput);
 	fprintf(stdout,"String Length : %d", userStringLength);
 
-	printf("\n\n");
-
-
-	/***********************************\
-	 * 	String Copy Function demonstration 
-	/***********************************/ 
+	printf("\n\n"); 
 
 	// Unallocation of used memory
 	if( userStringInput )
