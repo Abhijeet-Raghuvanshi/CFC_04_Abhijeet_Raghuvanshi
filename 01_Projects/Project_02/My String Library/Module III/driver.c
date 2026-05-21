@@ -46,6 +46,10 @@ int main(void)
 	fprintf(stdout,"Enter string 2 : ");
 	fgets(str2, MAX_LENGTH, stdin);
 
+	// removing Enter from both string
+	str1 = mv_removeEnter(str1);
+	str2 = mv_removeEnter(str2);
+	
 	// reallocating str2 after getting input
 	str2 = (char*) realloc(str2, sizeof(char) * (mv_strLen(str2) + 1));
 
