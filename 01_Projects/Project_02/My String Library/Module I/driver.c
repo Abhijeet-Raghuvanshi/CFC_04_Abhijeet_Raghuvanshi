@@ -45,6 +45,9 @@ int main(void)
 	// Reallocation of String
 	userStringInput = (char*) realloc(userStringInput, sizeof(char) * (mv_strLen(userStringInput + 1)));
 
+	// removing Enter from string
+	userStringInput = mv_removeEnter(userStringInput);
+
 	// Calculating length
 	long long userStringLength = mv_strLen( userStringInput );
 

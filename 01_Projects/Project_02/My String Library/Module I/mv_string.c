@@ -16,6 +16,32 @@
  * 		STRING INTERFACE FUNCTIONS
 \*************************************/ 
 
+extern char* 		mv_removeEnter(char* str)
+{
+	// Code
+
+	// Local variable
+	long long index = 0;
+
+	// Creating new string 
+	char* newStr = (char*) malloc(sizeof(char) * mv_strLen(str));
+
+	// Running loop for removing enter
+	while( str[index] != '\n' )
+	{
+		newStr[index] = str[index];
+		index++;
+	}
+
+	// adding null cahracter in the last index
+	newStr[index] = '\0';
+
+	// return new String
+	return( newStr );
+
+}
+
+
 extern long long mv_strLen(char* str)
 {
 	// Code
@@ -29,5 +55,5 @@ extern long long mv_strLen(char* str)
 	}
 
 	// returning length
-	return( length - 1 );
+	return( length );
 }
