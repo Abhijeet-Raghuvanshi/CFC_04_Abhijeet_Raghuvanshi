@@ -41,6 +41,9 @@ int main(void)
 	fprintf(stdout,"\nEnter a String to copy : ");
 	fgets(srcString, MAX_LENGTH, stdin);
 
+	// removing Enter from both string
+	srcString = mv_removeEnter(srcString);
+	
 	// reallocating srcString after getting input
 	srcString = (char*) realloc(srcString, sizeof(char) * (mv_strLen(srcString) + 1));
 

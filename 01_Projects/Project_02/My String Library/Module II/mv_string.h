@@ -14,6 +14,9 @@
 #define 	_MY_STRLIB_H
 
 // My string function declaration
+
+extern char* 		mv_removeEnter(char* str);
+
 extern long long 	mv_strLen(char* str);
 
 extern long long 	mv_strCpy(char* src, char* dest);
