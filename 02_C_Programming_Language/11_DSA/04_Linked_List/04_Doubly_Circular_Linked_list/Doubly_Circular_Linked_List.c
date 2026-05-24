@@ -24,7 +24,7 @@ static 		void* 		xmalloc( size_t nr_bytes )
 	// Error handling
 	if ( NULL == pointer )
 	{
-		fprintf(stdout,"ERROR: Memory out of bound\n");
+		fprintf(stderr,"ERROR: Memory out of bound\n");
 		exit ( FAILURE );
 	}
 
@@ -95,7 +95,7 @@ extern  	status_t  		mv_InsertFront(pdcll_t list, data_t newdata)
 	// Error handling 
 	if( NULL == list )
 	{
-		fprintf(stdout, "ERROR: List Not Found\n");
+		fprintf(stderr, "ERROR: List Not Found\n");
 		return( FAILURE );
 	}
 
@@ -109,7 +109,7 @@ extern  	status_t  		mv_InsertBack(pdcll_t list, data_t newdata)
 	// Error handling
 	if( NULL == list )
 	{
-		fprintf(stdout,"ERROR: List Not Found\n");
+		fprintf(stderr,"ERROR: List Not Found\n");
 		return( FAILURE );
 	}
 
@@ -124,13 +124,13 @@ extern  	status_t  		mv_InsertAt(pdcll_t list, long long index, data_t newdata)
 	// Error handling
 	if( NULL == list )
 	{
-		fprintf(stdout,"ERROR: List Not Found\n");
+		fprintf(stderr,"ERROR: List Not Found\n");
 		return( FAILURE );
 	}
 
 	if( index < 0 || index => list -> nr_elements )
 	{
-		fprintf(stdout,"ERROR : Index out of bound\n");
+		fprintf(stderr,"ERROR : Index out of bound\n");
 		return(FAILURE);
 	}
 
