@@ -19,7 +19,6 @@
 char* str1 = NULL;
 char* str2 = NULL;
 char* str3 = NULL;
-char* str4 = NULL;
 char* str5 = NULL;
 char* newStr = NULL;
 long long result = 0;
@@ -41,7 +40,6 @@ int main(void)
 	str1 = (char*) malloc(sizeof(char) * MAX_LENGTH);
 	str2 = (char*) malloc(sizeof(char) * MAX_LENGTH);
 	str3 = (char*) malloc(sizeof(char) * MAX_LENGTH);
-	str4 = (char*) malloc(sizeof(char) * MAX_LENGTH);
 	str5 = (char*) malloc(sizeof(char) * MAX_LENGTH);
 
 	// Prompt for user to get input
@@ -96,18 +94,6 @@ int main(void)
 	printf("\n\n");
 
 
-	// STRING CONCATE FUNCTION
-	printf("STRING CONCATE FUNCTION : \n\n");
-	printf("Before Concate : \n");
-	printf("String 1 : ->%s<-\n", str1);
-	printf("String 2 : ->%s<-\n", str2);
-
-	str4 = mv_strCat(str1, str2);
-
-	printf("After Concate : \n");
-	printf("New string : ->%s<-\n", str4);
-	printf("\n\n");
-
 
 	// STRING COMPARE FUNCTION
 	printf("STRING COMPARE FUNCTION : \n\n");
@@ -125,12 +111,27 @@ int main(void)
 
 	printf("\n\n");
 
+	
+
+	// STRING CONCATE FUNCTION
+	printf("STRING CONCATE FUNCTION : \n\n");
+	printf("Before Concate : \n");
+	printf("String 1 : ->%s<-\n", str1);
+	printf("String 2 : ->%s<-\n", str2);
+
+	mv_strCat(str1, str2);
+
+	printf("After Concate : \n");
+	printf("New string : ->%s<-\n", str1);
+	printf("\n\n");
+
+
 
 	// STRING COPY TO N NUMBER OF CHARACTERS
 	printf("STRING COPY TO N NUMBER OF CHARACTER : \n\n");
 	printf("Before Copying : \n");
 	printf("String 2 : ->%s<-\n", str2);
-	printf("New string : ->%s\n<-", str5);
+	printf("New string : ->%s<-\n", str5);
 
 	str5 = mv_strnCpy(str2, str5, 6);
 
@@ -204,7 +205,7 @@ int main(void)
 	printf("\n\n");
 
 
-	// Unallocation of used memory
+	// // Unallocation of used memory
 	if( str1 )
 	{
 		free(str1);
@@ -223,24 +224,18 @@ int main(void)
 		str3 = NULL;
 	}
 
-	if( str4 )
-	{
-		free(str4);
-		str4 = NULL;
-	}
-
 	if( str5 )
 	{
 		free(str5);
 		str5 = NULL;
 	}
 
-	// if( newStr )
-	// {
-	// 	newStr = NULL;
-	// }
+	if( newStr )
+	{
+		newStr = NULL;
+	}
 
-	// Work done
+	// // Work done
 
 	fprintf(stdout, "Exiting main()...");
 	printf("\n");

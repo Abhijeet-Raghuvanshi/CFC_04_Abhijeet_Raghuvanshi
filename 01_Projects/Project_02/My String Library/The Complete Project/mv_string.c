@@ -132,7 +132,7 @@ extern char* 		mv_strCat(char* str1, char* str2)
 
 /**
  * Function name : mv_strCmp
- * Function Brief : This function compare two given strings.
+ * Function Brief : This function compare two given strings, based on their ASCII value.
  * Input Params : 1) First String
  * 				  2) Second String
  * Returns : Long long integer status.
@@ -227,7 +227,7 @@ extern char*  		mv_strnCpy(char* src, char* dest, long long nr_characters)
 /**
  * Function name : mv_strnCmp
  * Function Brief : This function compare two given strings
- * 					to N number of characters.
+ * 					to N number of characters, based on their ASCII value.
  * Input Params : 1) First string
  * 				  2) Second string
  *				  3) Number of characters to compare
